@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Capitulo3AspRazor6931969/1.0.0": {
+        "runtime": {
+          "Capitulo3AspRazor6931969.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Capitulo3AspRazor6931969/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
